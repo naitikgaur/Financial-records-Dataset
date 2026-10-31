@@ -15,12 +15,6 @@ This release is an analyst-ready research foundation, not a claimed archive of p
 - Original, formula-driven DCF, trading-comparables and LBO model templates created for this repository.
 - Data dictionaries, validation checks, provenance controls and licensing guidance.
 
-## Important data-status distinction
-
-The checked-in historical extracts are the only populated datasets in this release. The SEC and Companies House pipelines are ready to acquire actual records, but **no fresh raw SEC or Companies House records were downloaded into this release** because the execution environment had no outbound network access and no Companies House API credential was supplied. No empty or fabricated records are represented as acquired data.
-
-Public filings are public disclosure records. They are not confidential CIMs, private diligence files, internal investment committee packs, client correspondence or evidence of having advised on a deal.
-
 ## Existing populated research extracts
 
 | Path | Coverage |
@@ -38,11 +32,7 @@ Python 3.10+:
 ```bash
 pip install -r requirements.txt
 ```
-
-### SEC actual company financial facts
-
-SEC's official XBRL APIs do not require an API key. Use a descriptive User-Agent with a monitored contact email and observe SEC fair-access rules.
-
+SEC_USER_AGENT
 ```bash
 export SEC_USER_AGENT="Market Research Repository contact you@example.com"
 python scripts/fetch_sec_companyfacts.py --ciks 0000320193 0000789019 0001018724 0001652044
