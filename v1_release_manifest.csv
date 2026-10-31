@@ -1,0 +1,7 @@
+path,type,status,notes
+scripts/fetch_sec_companyfacts.py,script,ready,Downloads actual SEC companyfacts when run with SEC User-Agent and network
+scripts/fetch_sec_transaction_filings.py,script,ready,Indexes public transaction-related filing events; analyst review required
+scripts/fetch_companies_house_accounts.py,script,ready,Requires Companies House API key and network
+models/market_research_financial_models_v1.xlsx,original model workbook,included,"Formula-driven DCF, trading comps and LBO templates"
+docs/PROVENANCE_AND_RIGHTS.md,documentation,included,Source rights and redistribution controls
+docs/CLIENT_FIT_ASSESSMENT.md,documentation,included,Clear distinction between public-source research and private workflow corpus

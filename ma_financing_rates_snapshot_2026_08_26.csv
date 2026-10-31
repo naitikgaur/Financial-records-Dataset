@@ -1,0 +1,6 @@
+series_id,series_name,observation_date,value_pct,frequency,underlying_series_url
+SOFR,Secured Overnight Financing Rate,2026-08-25,3.66,Daily,https://fred.stlouisfed.org/series/SOFR
+DFF,Federal Funds Effective Rate,2026-08-24,3.63,Daily,https://fred.stlouisfed.org/series/DFF
+MPRIME,Bank Prime Loan Rate,2026-07-01,6.75,Monthly,https://fred.stlouisfed.org/series/MPRIME
+DGS10,10-Year Treasury Constant Maturity Rate,2026-08-24,4.7,Daily,https://fred.stlouisfed.org/series/DGS10
+BAMLH0A0HYM2,ICE BofA US High Yield Index Option-Adjusted Spread,2026-08-25,2.7,Daily,https://fred.stlouisfed.org/series/BAMLH0A0HYM2

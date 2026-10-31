@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+data/public_filings/sec_companyfacts/*.json
+data/public_filings/uk_accounts/*.json
+data/public_filings/uk_accounts/*.pdf
+data/public_filings/uk_accounts/*.html
+data/public_filings/uk_accounts/*.bin
